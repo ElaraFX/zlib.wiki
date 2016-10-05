@@ -1,0 +1,13 @@
+## How to build ZLIB on Windows
+
+- Open CMake to generate MSVC solution
+- In CMAKE_CXX_FLAGS_RELEASE and CMAKE_C_FLAGS_RELEASE, replace all /MD with /MT
+- In CMAKE_CXX_FLAGS_DEBUG and CMAKE_C_FLAGS_DEBUG, replace all /MDd with /MTd
+
+Name|Value
+---|---
+ZLIB_BUILD_AMD64|OFF
+ZLIB_BUILD_ASM686|OFF
+ZLIB_BUILD_EXAMPLES|OFF
+ZLIB_BUILD_SHARED_LIBS|OFF
+ZLIB_BUILD_STATIC_LIBS|ON
